@@ -1,0 +1,108 @@
+body {
+  background-color: #ffc8d8;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  width: 800px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+h1 {
+  font-family: "Courier New", monospace;
+  font-size: 36px;
+  font-weight: bold;
+  text-align: center;
+  color: green;
+  margin: 0;
+}
+
+header p {
+  text-align: justify;
+  margin: 10px 20px;
+}
+
+a {
+  color: #1976d2;
+  text-decoration: none;
+}
+
+nav {
+  background-color: white;
+  border-radius: 12px;
+  width: 60%;
+  margin: 15px auto;
+  padding: 8px;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+nav li {
+  display: inline-block;
+  margin: 0 15px;
+  font-size: 15px;
+}
+
+article {
+  background-color: #e597ab;
+  border: 4px solid #b83b5e;
+  margin-bottom: 15px;
+  padding: 0 0 10px 0;
+  overflow: hidden;
+}
+
+article h2 {
+  background-color: #c4577a;
+  color: white;
+  font-variant: small-caps;
+  font-size: 16px;
+  margin: 0 0 10px 0;
+  padding: 6px 8px;
+}
+
+article p {
+  text-align: justify;
+  margin: 8px 10px;
+}
+
+article img {
+  width: 150px;
+  border: 3px solid #b83b5e;
+  margin: 5px 10px;
+}
+
+.derecha {
+  float: right;
+}
+
+.izquierda {
+  float: left;
+}
+
+.rojo {
+  color: red;
+}
+
+.subrayado {
+  text-decoration: underline;
+  background-color: #d9a3b3;
+}
+
+.flecha {
+  display: inline-block;
+  background-color: white;
+  border-radius: 8px;
+  font-size: 22px;
+  padding: 2px 8px;
+  margin: 5px 10px;
+  clear: both;
+}
+
+footer {
+  text-align: right;
+  font-size: 10px;
+}
